@@ -26,8 +26,6 @@ import { Component } from '@angular/core';
       }
     }
   `,
-  template: `
-    <div class="fixed inset-0 w-full h-1 z-50 bg-blue-400 progress-bar"></div>
-  `,
+  template: ` <div class="progress-bar fixed inset-0 z-50 h-1 w-full bg-blue-400"></div> `,
 })
 export class ReadingProgress {}

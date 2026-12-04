@@ -1,7 +1,9 @@
-import fm from 'front-matter';
-import { defineEventHandler, setHeader } from 'h3';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
+
+import fm from 'front-matter';
+import { defineEventHandler, setHeader } from 'h3';
+
 import { PostFrontmatter } from '../../../app/models/rss';
 
 export default defineEventHandler((event) => {

@@ -3,6 +3,7 @@ import { NgIcon, provideIcons } from '@ng-icons/core';
 import { lucideArrowRight, lucideMail } from '@ng-icons/lucide';
 import { radixGithubLogo, radixLinkedinLogo } from '@ng-icons/radix-icons';
 import { HlmButtonImports } from '@spartan-ng/helm/button';
+
 import { GITHUB_LINK, LINKEDIN_LINK } from '../../../core/constants';
 
 interface SocialLink {

@@ -1,6 +1,8 @@
 /// <reference types="vitest" />
 
 import analog, { PrerenderContentFile } from '@analogjs/platform';
+import angular from '@analogjs/vite-plugin-angular';
+import nitro from '@analogjs/vite-plugin-nitro';
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'vite';
 
@@ -53,6 +55,8 @@ export default defineConfig(({ mode }) => {
           ],
         },
       }),
+      angular(),
+      nitro(),
       tailwindcss(),
     ],
     test: {

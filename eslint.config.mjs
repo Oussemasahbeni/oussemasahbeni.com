@@ -6,6 +6,7 @@ import { configs as tsConfigs } from 'typescript-eslint';
 const { configs: jsConfigs } = eslintJs;
 
 export default defineConfig([
+  { ignores: ['dist/**', '.angular/**', 'node_modules/**'] },
   {
     files: ['**/*.ts'],
     ignores: ['**/src/app/components/ui/**'],
@@ -104,7 +105,7 @@ export default defineConfig([
   },
   {
     files: ['**/*.html'],
-    ignores: ['**/src/app/spartan/**'],
+    ignores: ['**/src/app/components/ui/**'],
     extends: [angularConfigs.templateRecommended, angularConfigs.templateAccessibility],
     rules: {
       '@angular-eslint/template/prefer-self-closing-tags': ['warn'],

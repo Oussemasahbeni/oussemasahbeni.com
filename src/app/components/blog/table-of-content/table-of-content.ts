@@ -1,15 +1,8 @@
 import { isPlatformBrowser } from '@angular/common';
-import {
-  Component,
-  DestroyRef,
-  DOCUMENT,
-  inject,
-  input,
-  PLATFORM_ID,
-  signal,
-} from '@angular/core';
+import { Component, DestroyRef, DOCUMENT, inject, input, PLATFORM_ID, signal } from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { fromEvent, throttleTime } from 'rxjs';
+
 import { TableOfContentItem } from './toc.util';
 
 @Component({
@@ -21,13 +14,13 @@ import { TableOfContentItem } from './toc.util';
   template: `
     @if (tableOfContentItems().length > 0) {
       <aside class="flex flex-row items-stretch">
-        <div class="w-px bg-border mr-4"></div>
+        <div class="bg-border mr-4 w-px"></div>
         <div class="flex flex-col gap-2 pb-4">
-          <h3 class="font-semibold mb-4 text-sm">Table of Contents</h3>
-          <nav class="flex flex-col gap-2 text-sm text-muted-foreground">
+          <h3 class="mb-4 text-sm font-semibold">Table of Contents</h3>
+          <nav class="text-muted-foreground flex flex-col gap-2 text-sm">
             @for (item of tableOfContentItems(); track item.id) {
               <a
-                class=" hover:text-blue-400 text-xs"
+                class="text-xs hover:text-blue-400"
                 [href]="'#' + item.id"
                 [class.pl-4]="item.level === 3"
                 [class.font-medium]="item.level === 2"

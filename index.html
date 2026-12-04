@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -25,10 +25,7 @@
     <meta name="language" content="English, French" />
     <meta name="MobileOptimized" content="320" />
     <meta name="mobile-web-app-capable" content="yes" />
-    <meta
-      name="apple-mobile-web-app-status-bar-style"
-      content="black-translucent"
-    />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Oussema Sahbeni" />
 
     <link rel="stylesheet" href="/src/styles.css" />
@@ -37,12 +34,7 @@
     <link rel="canonical" href="https://oussemasahbeni.com/" />
 
     <!-- RSS Feed -->
-    <link
-      rel="alternate"
-      type="application/rss+xml"
-      title="Oussema Sahbeni's Blog"
-      href="/api/rss.xml"
-    />
+    <link rel="alternate" type="application/rss+xml" title="Oussema Sahbeni's Blog" href="/api/rss.xml" />
 
     <!-- Sitemap -->
     <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
@@ -138,43 +130,25 @@
     <meta property="og:url" content="https://oussemasahbeni.com/" />
     <meta property="og:site_name" content="Oussema Sahbeni" />
     <meta property="og:locale" content="en_US" />
-    <meta
-      property="og:title"
-      content="Oussema Sahbeni | Full Stack Developer"
-    />
+    <meta property="og:title" content="Oussema Sahbeni | Full Stack Developer" />
     <meta
       property="og:description"
       content="Expert Full Stack Developer from Tunisia specializing in Angular, Spring Boot, Java, Keycloak and modern web technologies. Building scalable applications with AI integration, microservices architecture, and modular design."
     />
-    <meta
-      property="og:image"
-      content="https://oussemasahbeni.com/default-social.jpg"
-    />
-    <meta
-      property="og:image:alt"
-      content="Oussema Sahbeni - Full Stack Developer"
-    />
+    <meta property="og:image" content="https://oussemasahbeni.com/default-social.jpg" />
+    <meta property="og:image:alt" content="Oussema Sahbeni - Full Stack Developer" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@OussemaSahbeni" />
     <meta name="twitter:creator" content="@OussemaSahbeni" />
-    <meta
-      name="twitter:title"
-      content="Oussema Sahbeni | Software Engineer"
-    />
+    <meta name="twitter:title" content="Oussema Sahbeni | Software Engineer" />
     <meta
       name="twitter:description"
       content="Expert Software Engineer from Tunisia specializing in Angular, Spring Boot, Java, and modern web technologies. Building scalable applications with AI integration."
     />
-    <meta
-      name="twitter:image"
-      content="https://oussemasahbeni.com/default-social.jpg"
-    />
-    <meta
-      name="twitter:image:alt"
-      content="Oussema Sahbeni - Full Stack Developer"
-    />
+    <meta name="twitter:image" content="https://oussemasahbeni.com/default-social.jpg" />
+    <meta name="twitter:image:alt" content="Oussema Sahbeni - Full Stack Developer" />
 
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
 
@@ -186,35 +160,31 @@
 
     <script>
       if (
-        localStorage.theme === "dark" ||
-        (!("theme" in localStorage) &&
-          window.matchMedia("(prefers-color-scheme: dark)").matches)
+        localStorage.theme === 'dark' ||
+        (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)
       ) {
         if (document && document.documentElement) {
-          document.documentElement.classList.add("dark");
-          localStorage.setItem("theme", "dark");
+          document.documentElement.classList.add('dark');
+          localStorage.setItem('theme', 'dark');
         }
       } else {
         if (document && document.documentElement) {
-          document.documentElement.classList.remove("dark");
-          localStorage.setItem("theme", "light");
+          document.documentElement.classList.remove('dark');
+          localStorage.setItem('theme', 'light');
         }
       }
     </script>
 
     <!-- GOOGLE analytics -->
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=G-42206BJGCL"
-    ></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-42206BJGCL"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag() {
         dataLayer.push(arguments);
       }
-      gtag("js", new Date());
+      gtag('js', new Date());
 
-      gtag("config", "G-42206BJGCL");
+      gtag('config', 'G-42206BJGCL');
     </script>
   </head>
 

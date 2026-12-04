@@ -3,6 +3,7 @@ import { NgIcon, provideIcons } from '@ng-icons/core';
 import { lucideMoon, lucideSun } from '@ng-icons/lucide';
 import { HlmButtonImports } from '@spartan-ng/helm/button';
 import { play } from 'cuelume';
+
 import { ThemeService } from '../../../core/services/theme.service';
 
 @Component({

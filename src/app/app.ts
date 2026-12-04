@@ -1,8 +1,8 @@
 import { isPlatformBrowser } from '@angular/common';
 import { Component, PLATFORM_ID, inject } from '@angular/core';
 import { NavigationEnd, Router, RouterOutlet } from '@angular/router';
-
 import { bind } from 'cuelume';
+
 import { Footer } from './layout/footer/footer';
 import { Navbar } from './layout/navbar/navbar';
 import { BackToTop } from './shared/components/back-to-top/back-to-top';

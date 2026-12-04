@@ -1,5 +1,5 @@
 {
-    "cSpell.words": [
-        "angularjs"
-    ]
+  "cSpell.words": ["angularjs"],
+  "editor.defaultFormatter": "oxc.oxc-vscode",
+  "oxc.fmt.configPath": ".oxfmtrc.json"
 }

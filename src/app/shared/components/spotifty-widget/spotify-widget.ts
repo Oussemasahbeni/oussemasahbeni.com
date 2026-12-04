@@ -3,6 +3,7 @@ import { Component, inject } from '@angular/core';
 import { NgIcon, provideIcons } from '@ng-icons/core';
 import { lucideMusic } from '@ng-icons/lucide';
 import { HlmBadgeImports } from '@spartan-ng/helm/badge';
+
 import { SpotifyService } from '../../../core/services/spotify.service';
 
 @Component({
