@@ -46,12 +46,12 @@ export class Projects {
       ],
     },
     {
-      name: 'Keycloakify Shadcn Starter',
+      name: 'Keycloakify Editor',
       type: 'Keycloak Theme + Visual Editor',
       description:
         'A production-ready Keycloak login theme built with React, TypeScript, Tailwind CSS v4, shadcn/ui and Keycloakify v11 — plus a visual editor to tweak layout, colors, fonts and branding live and export a deployable .jar, no FreeMarker required.',
       techs: ['react', 'typescript', 'tailwindcss', 'shadcn', 'keycloakify'],
-      website: 'https://keycloakify-shadcn-starter-editor.vercel.app/',
+      website: 'https://editor.keycloakify.dev/',
       image: 'images/projects/keycloakify-editor.png',
       highlights: [
         'Live visual theme editor with .jar export',

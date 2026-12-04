@@ -1,4 +1,5 @@
 import { defineEventHandler } from 'h3';
+
 import { SpotifyNowPlayingResponse, SpotifyTokenResponse } from '../../../../app/models/spotify';
 
 const SPOTIFY_CLIENT_ID = process.env['SPOTIFY_CLIENT_ID'];

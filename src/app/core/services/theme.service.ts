@@ -1,4 +1,5 @@
 import { computed, DOCUMENT, effect, inject, Service, signal } from '@angular/core';
+
 import { LOCAL_STORAGE, WINDOW } from './tokens';
 
 export const THEMES = ['light', 'dark', 'system'] as const;

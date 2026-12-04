@@ -1,6 +1,7 @@
 import { injectContentFiles } from '@analogjs/content';
 import { MetaTag } from '@analogjs/router';
 import { ActivatedRouteSnapshot, ResolveFn } from '@angular/router';
+
 import { ContentMetadata } from '../../models/content-metadata';
 
 const BASE_URL = 'https://www.oussemasahbeni.com';
@@ -22,21 +23,15 @@ function toSocialImage(path: string): string {
   return path.replace(/\.webp$/, '.jpg');
 }
 
-function injectActiveContentMetadata(
-  route: ActivatedRouteSnapshot
-): ContentMetadata {
+function injectActiveContentMetadata(route: ActivatedRouteSnapshot): ContentMetadata {
   const file = injectContentFiles<ContentMetadata>().find((contentFile) => {
-    return (
-      contentFile.filename === `/src/content/${route.params['slug']}.md` ||
-      contentFile.slug === route.params['slug']
-    );
+    return contentFile.filename === `/src/content/${route.params['slug']}.md` || contentFile.slug === route.params['slug'];
   });
 
   return file!.attributes;
 }
 
-export const postTitleResolver: ResolveFn<string> = (route) =>
-  injectActiveContentMetadata(route).title;
+export const postTitleResolver: ResolveFn<string> = (route) => injectActiveContentMetadata(route).title;
 
 export const postMetaResolver: ResolveFn<MetaTag[]> = (route) => {
   const meta = injectActiveContentMetadata(route);

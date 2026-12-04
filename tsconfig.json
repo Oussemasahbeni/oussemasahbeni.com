@@ -31,8 +31,8 @@
       "@spartan-ng/helm/skeleton": ["./src/app/components/ui/skeleton/src/index.ts"],
       "@spartan-ng/helm/spinner": ["./src/app/components/ui/spinner/src/index.ts"],
       "@spartan-ng/helm/textarea": ["./src/app/components/ui/textarea/src/index.ts"],
-      "@spartan-ng/helm/utils": ["./src/app/components/ui/utils/src/index.ts"],
-      "@spartan-ng/helm/tooltip": ["./src/app/components/ui/tooltip/src/index.ts"]
+      "@spartan-ng/helm/tooltip": ["./src/app/components/ui/tooltip/src/index.ts"],
+      "@spartan-ng/helm/utils": ["./src/app/components/ui/utils/src/index.ts"]
     }
   },
   "angularCompilerOptions": {

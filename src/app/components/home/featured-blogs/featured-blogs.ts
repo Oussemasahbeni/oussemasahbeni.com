@@ -1,5 +1,6 @@
 import { injectContentFiles } from '@analogjs/content';
 import { Component } from '@angular/core';
+
 import { ContentMetadata } from '../../../models/content-metadata';
 import { FeaturedBlogPreview } from './featured-blog-preview';
 

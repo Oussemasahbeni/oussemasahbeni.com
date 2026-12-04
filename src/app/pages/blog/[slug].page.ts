@@ -2,17 +2,16 @@ import { injectContent, injectContentFiles, MarkdownComponent } from '@analogjs/
 import { RouteMeta } from '@analogjs/router';
 import { DatePipe, NgOptimizedImage } from '@angular/common';
 import { Component, computed, inject } from '@angular/core';
-
 import { toSignal } from '@angular/core/rxjs-interop';
 import { Router } from '@angular/router';
 import { NgIcon, provideIcons } from '@ng-icons/core';
 import { lucideCalendar, lucideClock } from '@ng-icons/lucide';
+import { simpleFacebook, simpleX } from '@ng-icons/simple-icons';
 import { HlmButtonImports } from '@spartan-ng/helm/button';
 import { HlmSkeletonImports } from '@spartan-ng/helm/skeleton';
+
 import { TableOfContent } from '../../components/blog/table-of-content/table-of-content';
 import { parseToc } from '../../components/blog/table-of-content/toc.util';
-
-import { simpleFacebook, simpleX } from '@ng-icons/simple-icons';
 import { postMetaResolver, postTitleResolver } from '../../core/resolvers/resolvers';
 import { ContentMetadata } from '../../models/content-metadata';
 import { ReadingProgress } from '../../shared/components/reading-progress/reading-progress';

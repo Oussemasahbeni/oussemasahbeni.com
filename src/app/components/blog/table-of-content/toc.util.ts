@@ -4,9 +4,7 @@ export interface TableOfContentItem {
   level: number;
 }
 
-export function parseToc(
-  content: string | object | undefined
-): TableOfContentItem[] {
+export function parseToc(content: string | object | undefined): TableOfContentItem[] {
   if (typeof content !== 'string' || !content) return [];
 
   // Regex breakdown:
