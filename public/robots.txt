@@ -3,6 +3,3 @@ Allow: /
 
 # Sitemap
 Sitemap: https://oussemasahbeni.com/sitemap.xml
-
-# Crawl-delay 
-Crawl-delay: 1
